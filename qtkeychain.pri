@@ -3,7 +3,7 @@
 # It can break at anytime or be removed without notice.
 
 lessThan(QT_MAJOR_VERSION, 5) {
-    error("qtkeychain requires Qt 5 or later")
+    warning("qtkeychain requires Qt 5 or later")
 }
 
 QTKEYCHAIN_PWD = $$PWD/qtkeychain
